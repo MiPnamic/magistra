@@ -1,0 +1,7 @@
+.venv/
+data/
+__pycache__/
+*.fbin
+*.npy
+results.json
+.uv-cache/

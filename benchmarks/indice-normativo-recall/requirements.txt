@@ -1,0 +1,11 @@
+# Round-2 (recall) deps. torch is installed separately from the cu128 index:
+#   uv pip install numpy torch --index-url https://download.pytorch.org/whl/cu128
+# transformers is pinned: the arctic-m gte remote code breaks on transformers 5.x
+# (device-side assert in the embeddings forward); 4.49 is the tested line.
+numpy
+sentence-transformers>=3.0
+transformers==4.49.0
+lancedb>=0.33
+usearch>=2.25
+pyarrow
+einops
